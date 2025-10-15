@@ -1,0 +1,14 @@
+git init
+.next/
+dist/
+.env
+.env.local
+dev.db
+prisma/dev.db" >> .gitignore
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu-email@ejemplo.com"
+git add -A
+git commit -m "Rifas MVP inicial"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/rifas-app.git
+git push -u origin main
